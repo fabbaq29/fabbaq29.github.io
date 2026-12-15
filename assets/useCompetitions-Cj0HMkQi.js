@@ -1,0 +1,1 @@
+import{u as o}from"./useQuery-BQAf7PgS.js";import{s as t}from"./client-Q2KEnmcs.js";import{S as s}from"./index-D5i_s0hS.js";function u(){return o({queryKey:["competitions"],queryFn:async()=>{const{data:e,error:r}=await t.from("competitions").select("*").order("name",{ascending:!0});if(r)throw r;return e},staleTime:s.hour})}export{u};
